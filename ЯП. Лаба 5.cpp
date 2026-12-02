@@ -1,4 +1,4 @@
-//Задача 1
+//в„–1
 //#include <vector>
 //#include <iostream>
 //static void merge(std::vector<int>& arr, int left, int mid, int right) {
@@ -50,7 +50,7 @@
 //    return 0;
 //}
 
-//Задача 2
+//в„–2
 //#include <iostream>
 //#include <vector>
 //
@@ -83,7 +83,7 @@
 //    return 0;
 //}
 
-//Задача 3
+//в„–3
 //#include <iostream>
 //#include <vector>
 //
@@ -110,7 +110,7 @@
 //    return 0;
 //}
 
-//Задача 4
+//в„–4
 //#include <iostream>
 //#include <vector>
 //
@@ -163,7 +163,7 @@
 //    return 0;
 //}
 
-//Задача 5
+//в„–5
 //#include <iostream>
 //#include <vector>
 //#include <algorithm>
@@ -193,7 +193,7 @@
 //    return 0;
 //}
 
-//Задача 6
+//в„–6
 //#include <iostream>
 //#include <vector>
 //#include <windows.h>
@@ -220,20 +220,20 @@
 //    vector<int> list2 = { 1, 3, 2, 4, 5 };
 //    vector<int> list3 = {};
 //
-//    cout << "Список 1: ";
+//    cout << "Г‘ГЇГЁГ±Г®ГЄ 1: ";
 //    for (int x : list1) cout << x << " ";
-//    if (isSorted(list1)) cout << " - отсортирован\n";
-//    else cout << " - НЕ отсортирован\n";
+//    if (isSorted(list1)) cout << " - Г®ГІГ±Г®Г°ГІГЁГ°Г®ГўГ Г­\n";
+//    else cout << " - ГЌГ… Г®ГІГ±Г®Г°ГІГЁГ°Г®ГўГ Г­\n";
 //
-//    cout << "Список 2: ";
+//    cout << "Г‘ГЇГЁГ±Г®ГЄ 2: ";
 //    for (int x : list2) cout << x << " ";
-//    if (isSorted(list2)) cout << " - отсортирован\n";
-//    else cout << " - НЕ отсортирован\n";
+//    if (isSorted(list2)) cout << " - Г®ГІГ±Г®Г°ГІГЁГ°Г®ГўГ Г­\n";
+//    else cout << " - ГЌГ… Г®ГІГ±Г®Г°ГІГЁГ°Г®ГўГ Г­\n";
 //
-//    cout << "Список 3: ";
+//    cout << "Г‘ГЇГЁГ±Г®ГЄ 3: ";
 //    for (int x : list3) cout << x << " ";
-//    if (isSorted(list3)) cout << " - отсортирован\n";
-//    else cout << " - НЕ отсортирован\n";
+//    if (isSorted(list3)) cout << " - Г®ГІГ±Г®Г°ГІГЁГ°Г®ГўГ Г­\n";
+//    else cout << " - ГЌГ… Г®ГІГ±Г®Г°ГІГЁГ°Г®ГўГ Г­\n";
 //
 //    return 0;
 //}
